@@ -1,5 +1,7 @@
 # Te Hago Hueco
 
+**CERRADA el 24-12-2026.** La alta velocidad volvió a funcionar. `index.html` es ahora solo la página de cierre (estática, sin Supabase); `api/` se eliminó y `/api/*` lleva a esa página; `.vercelignore` deja fuera todo lo demás. La web completa, tal como estaba, está en la rama `web-activa` (commit 9c014e2). Pendiente: borrar los datos de Te Hago Hueco en Supabase (el proyecto BlaBlaHelp puede tener cosas de otros proyectos personales de Nico: revisar antes de borrar nada) y, cuando esté hecho, cambiar en la página "vamos a borrar" por "hemos borrado".
+
 Web solidaria sin ánimo de lucro para compartir coche Madrid–Andalucía mientras la alta velocidad está interrumpida (accidente de Urda, 28-10-2026).
 
 ## Archivos

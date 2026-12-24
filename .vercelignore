@@ -1,0 +1,6 @@
+# La web está cerrada: solo se publica la página de cierre.
+supabase
+schema.sql
+municipios.json
+*.md
+.taste-skill
